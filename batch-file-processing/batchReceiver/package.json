@@ -12,10 +12,10 @@
   "author": "Daria Kiritseva",
   "license": "ISC",
   "dependencies": {
-    "axios": "^0.19.2",
-    "body-parser": "^1.18.3",
+    "axios": "^0.34.0",
+    "body-parser": "^1.20.9",
     "ejs": "^3.0.1",
-    "express": "^4.16.4",
-    "uuid": "^7.0.1"
+    "express": "^4.22.3",
+    "uuid": "^14.0.0"
   }
 }
